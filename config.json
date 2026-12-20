@@ -1,5 +1,5 @@
 {
-  "enabled": false,
-  "message": "Maintenance break - bypass paused for an update. Back in a few hours.",
-  "latest_version": "1.1"
+  "enabled": true,
+  "message": "",
+  "latest_version": "1.0"
 }
