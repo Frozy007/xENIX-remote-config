@@ -1,5 +1,5 @@
 {
-    "latest_version":  "1.0",
-    "message":  "",
-    "enabled":  true
+  "enabled": false,
+  "message": "Bypass is closed. Wait for update.",
+  "latest_version": "1.0"
 }
